@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Rubik Timer Pro</string>
+    <string name="nav_timer">Bấm giờ</string>
+    <string name="nav_history">Lịch sử</string>
+    <string name="nav_videos">Video kỷ lục</string>
+    <string name="nav_stats">Thống kê</string>
+    <string name="nav_settings">Cài đặt</string>
+    <string name="privacy_note">100% dữ liệu và video 3x3 được lưu ngoại tuyến trên điện thoại. Không cần đăng nhập, không máy chủ, không quảng cáo.</string>
+</resources>

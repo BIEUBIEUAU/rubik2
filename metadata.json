@@ -1,0 +1,6 @@
+{
+  "name": "Rubik Timer Pro",
+  "description": "Ứng dụng bấm giờ giải Rubik 3x3 chuyên nghiệp: chính xác 0.001s, kiểm tra 15s WCA, tự động bật camera trước, tự lưu video khi phá kỷ lục, Ao5/Ao12, huy hiệu và sao lưu CSV/JSON.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
